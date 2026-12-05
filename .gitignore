@@ -182,3 +182,6 @@ cython_debug/
 *.avi
 *.mp4
 *.pt
+dataset/coco_raw/README.roboflow.txt
+/dataset
+input/Basketball Players.v1i.coco.zip
