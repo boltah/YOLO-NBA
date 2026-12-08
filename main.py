@@ -1,8 +1,8 @@
 from ultralytics import YOLO
 
-model = YOLO("yolo26x")
+model = YOLO("weights.pt")
 
-results = model.predict("input_videos/video_1.mp4", save=True)
+results = model.predict("input/video_1.mp4", save=True)
 print(results)
 
 print("====================")
