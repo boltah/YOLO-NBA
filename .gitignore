@@ -185,3 +185,9 @@ cython_debug/
 dataset/coco_raw/README.roboflow.txt
 /dataset
 input/Basketball Players.v1i.coco.zip
+/YOLO NBA/raw
+/YOLO NBA/test/images
+/YOLO NBA/test
+/YOLO NBA/train
+/YOLO NBA/valid
+YOLO NBA/data.yaml
